@@ -131,7 +131,9 @@ in
         RestartSec = 30;
         Nice = 10;
         IOSchedulingClass = "idle";
-        Environment = [ "PROTON_DRIVE_LOG_LEVEL=INFO" ];
+        # WARN statt INFO: das SDK (CLI 0.9.0) schreibt auf INFO Upload-Tokens ins
+        # Log; behoben upstream in 837496f6d, ab dem nächsten CLI-Release wieder INFO.
+        Environment = [ "PROTON_DRIVE_LOG_LEVEL=WARN" ];
       };
       Install.WantedBy = [ "default.target" ];
     };
