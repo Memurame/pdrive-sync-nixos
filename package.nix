@@ -16,7 +16,7 @@
 }:
 
 let
-  version = "0.7.1";
+  version = "0.7.2";
   channel = "beta";
 in
 proton-drive-cli.overrideAttrs (old: {
